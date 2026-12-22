@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "id": "gilla_vmc_sync",
+  "version": "1.0.0",
+  "name": "GILLA VMC Speed Sync",
+  "description": "Automatically runs /vmc set gtMaxJumpSpeed 15 for Monster/Sandbox and 10 for Gilla/Lobby when datapack titles appear.",
+  "authors": ["GILLA Remake"],
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.gilla.vmcsync.GillaVmcSyncClient"
+    ]
+  },
+  "mixins": [
+    "gilla_vmc_sync.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "1.21.4",
+    "java": ">=21"
+  }
+}
